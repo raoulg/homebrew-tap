@@ -1,11 +1,11 @@
 cask "atlas-studio-nightly" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "0.75.0-nightly.202611211128"
-  sha256 arm:   "caf4ce1cabbea8c2c3e80aeeef3db8b1485143ffad1fdb9a77e5891b8e96c8f3",
-         intel: "6cd480e7308c11325114cdfd6409711339e6e0d7acf8aaf72cf2e172d2a05695"
+  version "0.75.0-nightly.202612091048"
+  sha256 arm:   "4ae54bec026282a17a825aea5bcfeafb528d92a7c825ba0f92684b7051fd3159",
+         intel: "4e8381adaff393c7c5e8d31b43487a92bf769ff7c83b1c122fd4095df32e94a7"
 
-  url "https://github.com/raoulg/atlas/releases/download/nightly-#{version.split(".").last}/atlas-studio-#{arch}-apple-darwin.dmg"
+  url "https://github.com/raoulg/atlas/releases/download/nightly-#{version.sub(/.*\./, "")}/atlas-studio-#{arch}-apple-darwin.dmg"
   name "Atlas Studio Nightly"
   desc "Draws what a program is, beneath its language: the nightly build"
   homepage "https://atlas.pttrn.io/"
