@@ -1,9 +1,9 @@
 cask "atlas-studio-nightly" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "0.75.0-nightly.202612091704"
-  sha256 arm:   "880c657138727f22acf57a974f623fb25b5bc1bedc79c21f0e0da96dbffa0cd4",
-         intel: "bd000ebbb749bd2d160b4c048fa4cd734461c050427cd69a40eec451efd30acf"
+  version "0.75.0-nightly.202612101837"
+  sha256 arm:   "314b87d100c23421c606b75a4f8205fa33c94fbaf4b4f3e131b77e16bb8000ac",
+         intel: "197cabde0d9c84973dc1c1821e3613a4e5c5c3df6a5db0fba82d4a3b5eefb162"
 
   url "https://github.com/raoulg/atlas/releases/download/nightly-#{version.sub(/.*\./, "")}/atlas-studio-#{arch}-apple-darwin.dmg"
   name "Atlas Studio Nightly"
