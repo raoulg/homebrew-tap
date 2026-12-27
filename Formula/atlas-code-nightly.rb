@@ -1,7 +1,7 @@
 class AtlasCodeNightly < Formula
   desc "Atlas — your code's topology: the nightly build"
   homepage "https://atlas.pttrn.io/"
-  version "0.75.0-nightly.202612261023"
+  version "0.75.0-nightly.202612271033"
   license "AGPL-3.0-only"
 
   # A nightly of `next`, built when `next` has moved and its tests are green: one pre-release per build.
@@ -9,23 +9,23 @@ class AtlasCodeNightly < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/raoulg/atlas/releases/download/nightly-202612261023/atlas-code-aarch64-apple-darwin.tar.gz"
-      sha256 "1a779214f5e47ccd46056f40b4b56187771a336a0752f8d5d9f2e1586ac1e36b"
+      url "https://github.com/raoulg/atlas/releases/download/nightly-202612271033/atlas-code-aarch64-apple-darwin.tar.gz"
+      sha256 "6721dcf0fa0201d1ce9f045c9b5d8693c36c71e566cc02dddbd15e3f569b68f7"
     end
     on_intel do
-      url "https://github.com/raoulg/atlas/releases/download/nightly-202612261023/atlas-code-x86_64-apple-darwin.tar.gz"
-      sha256 "7c6c3e1d72934414cf2709a71840929452e642c14ed66019dd9f90cc1474fccc"
+      url "https://github.com/raoulg/atlas/releases/download/nightly-202612271033/atlas-code-x86_64-apple-darwin.tar.gz"
+      sha256 "0d6f253b384e78a419f290284269570079a25707fd424931ba294fb66eb6e108"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/raoulg/atlas/releases/download/nightly-202612261023/atlas-code-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "a1c13eb07db8fad7d3ab1384612c805d7a570dd5e49deba495756d1b88e906c7"
+      url "https://github.com/raoulg/atlas/releases/download/nightly-202612271033/atlas-code-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "4a6fa8f52c15724a2014122087bef30828bbaab0443a761083701fa6b6aaa54e"
     end
     on_intel do
-      url "https://github.com/raoulg/atlas/releases/download/nightly-202612261023/atlas-code-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "df8ad9ec112e82e2e38f06b1bbe691d8b147d438cbc1f6f68fd8b1c8a10bfac8"
+      url "https://github.com/raoulg/atlas/releases/download/nightly-202612271033/atlas-code-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "8c5e4dc3fefb188d6d24eb1d463af256291488d0224f556b5779e9a73cc08c78"
     end
   end
 
